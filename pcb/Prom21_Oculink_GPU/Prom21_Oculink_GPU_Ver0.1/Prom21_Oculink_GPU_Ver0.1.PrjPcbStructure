@@ -1,0 +1,6 @@
+Record=TopLevelDocument|FileName=Connector.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Connector.SchDoc|FileName=Prom21Core.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Connector.SchDoc|FileName=pwr.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=Connector.SchDoc|FileName=Sheet1.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Connector.SchDoc|FileName=Signal.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=Connector.SchDoc|FileName=USB.SchDoc|SheetNumber=5
